@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>uz</string>
+	<key>CFBundleDisplayName</key>
+	<string>Oʻzbekcha Q</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.eskilotin.keyboardlayout.ozbekchaq</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Oʻzbekcha Q</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1.0.0</string>
+	<key>KLInfo_Oʻzbekcha Q</key>
+	<dict>
+		<key>TISInputSourceID</key>
+		<string>com.eskilotin.keyboardlayout.ozbekchaq.ozbekchaq</string>
+		<key>TISIntendedLanguage</key>
+		<string>uz-Latn</string>
+	</dict>
+</dict>
+</plist>
